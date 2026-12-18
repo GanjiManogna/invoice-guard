@@ -609,3 +609,67 @@ The development database's observed size and last-write timestamp remained uncha
 - A fresh Python environment and `npm ci` installed dependencies in the isolated copy. The Edge prepared-demo workflow passed there with Gemini disabled. The temporary copy was removed after verification.
 - Candidate secret scanning and screenshot contact-sheet review found no exposed configured secrets. The only pattern matches were test placeholders. See [repository preparation](PHASE10C_REPOSITORY_PREPARATION.md).
 - No live Gemini requests, deployment, provisioning, credential or billing changes occurred.
+
+## Phase 10D — Hosted verification (18 December 2026)
+
+- Production frontend: https://invoice-guard-lac.vercel.app/
+- Production API: https://invoice-guard-abr7.onrender.com/
+
+### Observed results
+
+- Hosted HTTPS login opened the dashboard. The browser completed individual field review, validation and approval of the prepared valid invoice.
+- The prepared incorrect calculation, missing-information and duplicate examples were blocked after validation. The duplicate test first approved the valid original in the same workspace.
+- Browser logout returned to sign-in. Hosted API logout invalidated the bearer session.
+- Refreshing during an unexpired session returned to sign-in. The current frontend keeps its bearer token in memory. A new login creates a new workspace, so previous records are not visible in that new workspace.
+- Two independent hosted sessions were checked. The owner could read its test record (200), the other workspace received 404 and its list was empty. Expiring only the newly created test session in PostgreSQL caused hosted reads to return 401. No session settings changed.
+- PostgreSQL readback confirmed the hosted test record and earlier records remained stored. The health endpoint returned 200.
+- CORS preflight allowed the production Vercel origin (200) and rejected an untrusted origin (400).
+- Edge checks at 1440 × 900 and 390 × 844 passed for the prepared workflow and mobile document/review views. The automated run recorded zero console errors, zero page errors and one failed request. The request's cause was not captured.
+- The browser test made zero extraction requests. Hosted zero-budget enforcement was deliberately not directly tested to avoid any possibility of a Gemini request. Both budget settings were intended to remain zero; deployed environment values were not independently inspected.
+- The Vercel dashboard required sign-in, so the deployed build's Node.js version remains unconfirmed. Check the production deployment's build log and project Build and Deployment settings. The recommended setting was 22.x.
+
+### Evidence
+
+[Hosted screenshots and test report](screenshots/phase10d-hosted/) contain the dashboard, prepared review, approved view, three blocked examples and mobile views. Native PDF rendering can vary in headless browsers.
+
+The first four synthetic verification records were Prepared-SYN-001.pdf (approved), Prepared-SYN-004.pdf (draft), Prepared-SYN-003.pdf (draft), and Prepared-SYN-001.pdf (draft duplicate). At the final database check there were 14 invoice rows: 4 approved and 10 draft. Subsequent verification created ten additional synthetic records. No invoice records were deleted.
+
+### Phase 10E plan
+
+1. Finish the README with the production URLs, architecture, setup and limitations, including the refresh behavior and explicit document-type attestation.
+2. Record a short demonstration using prepared synthetic examples. Show valid review, blocked discrepancies, missing information and duplicate detection.
+3. Prepare the required AI conversation transcripts and review them for credentials and private information before submission.
+4. Confirm the deployed Node.js version in Vercel, review the submission links and submit through the approved channel.
+5. Defer repository cleanup until after submission as requested.
+
+No application code, session settings, billing settings or production configuration were changed. No Gemini requests, commits or pushes were made during this verification.
+## Phase 10E.2 — Review of recorded verification evidence
+
+This review used saved evidence only. No new provider requests or test runs were made.
+
+| Fixture | Expected | Observed and checked |
+| --- | --- | --- |
+| SYN-007 | 22 fields and 3 lines | 22/22 values and statuses matched; 3/3 lines. The live upload reached review. Browser automation stopped opening a line; an offline replay completed review. |
+| SYN-008 | Extract the PDF | HTTP 503. No normalized result or validation. This is a provider failure. |
+| SYN-009 | 34 fields across 6 lines | 34/34 matched, including the second page; reviewed and ready. |
+| SYN-010 | Leave the missing invoice number absent | Null and not_present matched ground truth; 13/13 fields matched. Required-field and identity checks blocked approval. |
+| SYN-011 | Preserve the printed total of 125 | 14/14 fields matched, including 125. The arithmetic should be 120; TOTAL_MISMATCH blocked approval. |
+| SYN-013 | Detect the approved original | HTTP 503. A synthetic approved original was set up, but live duplicate detection could not be evaluated. |
+| SYN-018 | Recognize a quotation as outside invoice scope | The model copied the supplier, GBP, 72 and one partial line into invoice-shaped fields. It did not independently classify the quotation. The clerk withheld invoice confirmation and approval remained blocked. |
+| SYN-020 | Mark the blurred number and total unreadable | 12/14 values and statuses matched. BLUR-020 and 120 were returned as extracted. Both were left unconfirmed and approval was blocked. |
+
+### How the mistakes were identified
+
+The saved responses were compared with independently prepared fixture ground truth and the [field audit](phase10a/FIELD_AUDIT.md). The audit also compares source excerpts and page references with PDF text or the underlying image print. A literal text match cannot establish that blurred text was readable. For SYN-020, the fixture deliberately obscured those fields, so the extracted status was incorrect even where the underlying text matched.
+
+The [live report](PHASE10A_LIVE_REPORT.md) and [comparison data](phase10a/comparison.json) record validation outcomes and the distinction between live review and offline replay. The browser selector failure was corrected for replay. The runner also missed its repeated-failure stop condition after the second 503; that condition was corrected and regression-tested afterward. Eight attempts were used, including two made after the stop condition should have triggered.
+
+The [hosted browser report](screenshots/phase10d-hosted/report.json) covers prepared examples. The automated regression baseline of 375 backend and 23 frontend tests used isolated or mocked checks. Neither establishes general extraction accuracy.
+
+## Phase 10E.4 — Deployment update (user-reported)
+
+The user reported a successful manual SYN-001.pdf upload on the hosted application and a temporary five-attempt extraction budget for recording and testing. The budget and result were not independently rechecked in this documentation pass. Earlier Phase 10D evidence remains a prepared-demo verification with hosted zero-budget enforcement untested at that time. No new Gemini requests or deployment changes were made here.
+
+## Phase 10E.5 — Manual budget observation
+
+The project author reported that, before live extraction was enabled, a hosted upload displayed the extraction budget exhausted message with the budget at zero. This is a manual observation. Codex did not invoke the hosted extraction endpoint to verify it. The later temporary five-attempt recording budget is a separate reported configuration.

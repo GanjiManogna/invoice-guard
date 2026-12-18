@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="32" viewBox="0 0 672 32" role="img" aria-label="React, Vite, Tailwind CSS, FastAPI, Gemini, SQLAlchemy and PostgreSQL">
+<g><rect x="0" y="1" width="75" height="30" rx="7" fill="#153d32"/><text x="37.5" y="21" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">React</text></g>
+<g><rect x="81" y="1" width="65" height="30" rx="7" fill="#153d32"/><text x="113.5" y="21" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Vite</text></g>
+<g><rect x="152" y="1" width="112" height="30" rx="7" fill="#153d32"/><text x="208" y="21" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Tailwind CSS</text></g>
+<g><rect x="270" y="1" width="85" height="30" rx="7" fill="#153d32"/><text x="312.5" y="21" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">FastAPI</text></g>
+<g><rect x="361" y="1" width="79" height="30" rx="7" fill="#153d32"/><text x="400.5" y="21" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Gemini</text></g>
+<g><rect x="446" y="1" width="112" height="30" rx="7" fill="#153d32"/><text x="502" y="21" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">SQLAlchemy</text></g>
+<g><rect x="564" y="1" width="108" height="30" rx="7" fill="#153d32"/><text x="618" y="21" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff">PostgreSQL</text></g>
+</svg>

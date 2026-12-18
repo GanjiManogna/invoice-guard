@@ -1,32 +1,78 @@
 # The Invoice That Almost Got Paid: Manogna Ganji
 
-InvoiceGuard is a SmartDocs Associate Developer take-home prototype for council invoice review. It combines AI-assisted extraction with deterministic checks and a human approval decision.
+<p><img src="docs/assets/invoiceguard-mark.svg" width="64" alt="InvoiceGuard shield"></p>
 
-![Prepared synthetic review](docs/screenshots/phase10b-security/02-prepared-review.png)
+**InvoiceGuard** is a council invoice review prototype built for the SmartDocs Associate Developer — Early Careers challenge. It brings extracted evidence, financial checks and human approval into one workspace.
+
+**[Live application](https://invoice-guard-lac.vercel.app/) · [API](https://invoice-guard-abr7.onrender.com) · [Repository](https://github.com/GanjiManogna/invoice-guard)**
+
+![React, Vite, Tailwind CSS, FastAPI, Gemini, SQLAlchemy and PostgreSQL](docs/assets/technology-badges.svg)
+
+**398 passing automated tests · 20 synthetic fixtures · 4 supported currencies**
 
 ## The problem, in my words
 
-A council can receive an invoice with an incorrect total or a duplicate submission. Manual entry makes those problems easier to miss. A clerk needs to compare the supplier document with the extracted evidence, investigate discrepancies and decide whether approval is appropriate. InvoiceGuard records approval only. It never initiates a payment.
+A council clerk needs to spot incorrect totals and repeat invoices before approving them. Manual transcription makes this harder. InvoiceGuard extracts evidence for review, checks the numbers and duplicate identity, and requires an explicit human decision. Approval records a decision in the application. It never initiates a payment.
 
 ## Questions I asked (and the answers), and questions I'd still ask
 
-The project records working questions about supported formats, currencies, rounding, missing fields, duplicate identity, retention and reviewer authority. No customer answers are recorded as confirmed policy. I would still ask who owns council-wide history, how quotations should be identified, and what evidence is required for unreadable fields. See [questions and assumptions](docs/QUESTIONS_AND_ASSUMPTIONS.md).
+I submitted these questions on 16 December. The team has not responded yet.
+
+1. Does the council receive invoices in a single currency and tax format, or should the tool support multiple currencies and formats?
+2. What information should determine whether an invoice is a duplicate? Would the combination of supplier and invoice number be sufficient, or should we also compare amounts, dates and previous payment records?
+3. Should the clerk be able to correct extracted fields before approval, and should those corrections be recorded for auditing?
+4. Are there any restrictions on sending invoice documents to external AI services, considering that they may contain sensitive supplier and financial information?
+5. Should approval in this prototype mean marking an invoice as verified for further processing, rather than initiating an actual payment?
+
+I would also ask who owns council-wide duplicate history and how quotations and credit notes should be handled. The [Questions and Assumptions note](docs/QUESTIONS_AND_ASSUMPTIONS.md) records further open questions.
 
 ## Assumptions I made
 
-The prototype accepts PDF, PNG and JPEG files up to 10 MiB. INR, USD, EUR and GBP are supported with a provisional absolute tolerance of 0.01. Decimal values preserve financial precision. Duplicate checks use file hashes, normalized supplier and invoice number, and possible matches on supplier, date, currency and total. Missing values remain unresolved until reviewed. Optional financial components require explicit non-applicability decisions where appropriate.
-
-Fixtures and demonstrations are synthetic. Demo workspaces have isolated duplicate histories. Approval records a decision after human review and server validation. It does not initiate payment or establish that a supplier was paid.
+- Supported currencies are INR, USD, EUR and GBP, with a provisional absolute tolerance of 0.01. Monetary calculations use Decimal. Tax-exclusive invoices are the supported case.
+- Supplier name and invoice number, file hashes and conservative possible-match checks are provisional duplicate signals. Demo histories are isolated by session.
+- Missing information stays unresolved until a clerk reviews it. Optional financial components can be marked not applicable only with a reason. Correcting an extraction error must preserve the supplier's printed amount, including an incorrect one.
+- Only synthetic documents should be used. External AI privacy and retention rules remain unconfirmed. The prototype requires explicit document-type confirmation and does not independently classify quotations.
 
 ## What I built and how to run it
 
-```text
-Document upload → Gemini extraction → structured evidence → human review
-                                                       ↓
-                    protected approval ← duplicate and financial checks
-```
+AI extraction, deterministic validation and explicit human approval are separate responsibilities. Gemini proposes structured evidence. FastAPI validates it with Pydantic, SQLAlchemy persists review records, and server-side checks determine readiness. React, Vite and Tailwind provide the review interface. SQLite is used locally and PostgreSQL in deployment.
 
-React, Vite and Tailwind CSS provide the interface. FastAPI and Pydantic handle the API and structured data. SQLAlchemy uses SQLite locally and supports PostgreSQL configuration. Gemini extraction is separate from deterministic validation.
+### Architecture
+
+![System architecture showing the Vercel frontend, Render API, Gemini extraction, deterministic checks and database options](docs/assets/system-architecture.svg)
+
+![Invoice workflow showing human review, validation, blocked approval and protected human approval](docs/assets/invoice-workflow.svg)
+
+The [live application](https://invoice-guard-lac.vercel.app/) uses the [Render API](https://invoice-guard-abr7.onrender.com) and Supabase PostgreSQL. PostgreSQL runtime and hosted HTTPS workflows were verified. Reviewers can sign in with the demo access code supplied privately. The code is never published here. Free hosting may cold-start, so the first request can take longer.
+
+Choose **Upload invoice** and a prepared synthetic example for the hosted demo. Review fields, save and validate, then confirm approval when eligible. Approve the valid original before loading the duplicate in the same session. Prepared examples make no Gemini calls.
+
+Live extraction is temporarily enabled for recording and testing. The reported budget is **five attempts** and may change before submission. A manual hosted upload of SYN-001.pdf was reported successful. Prepared examples remain available as a fallback.
+
+### Application views
+
+![Local synthetic invoice overview](docs/screenshots/phase9/01-empty-dashboard.png)
+
+*Local mocked dashboard.*
+
+![Synthetic invoice beside its review fields in the local test interface](docs/screenshots/phase9/03-review-workspace.png)
+
+*Local mocked review of a synthetic invoice.*
+
+<details>
+<summary>View upload, approval and verification screenshots</summary>
+
+Upload and approval views come from local mocked testing. The remaining views are hosted prepared examples. All use synthetic data.
+
+| Upload | Approved invoice |
+| --- | --- |
+| ![Local synthetic PDF selected for upload](docs/screenshots/phase9/02-selected-upload.png) | ![Approved read-only synthetic invoice](docs/screenshots/phase9/06-approved-readonly.png) |
+| Hosted financial discrepancy | Hosted duplicate block |
+| ![Expected GBP 750 versus printed GBP 700](docs/screenshots/phase10d-hosted/04-financial-blocked.png) | ![Previously approved invoice blocks duplicate approval](docs/screenshots/phase10d-hosted/06-duplicate-blocked.png) |
+| Hosted mobile review | |
+| <img src="docs/screenshots/phase10d-hosted/08-mobile-review.png" width="240" alt="Mobile review view with document and review tabs"> | |
+
+</details>
 
 ### Local setup
 
@@ -41,51 +87,30 @@ npm.cmd ci
 Set-Location ..
 ```
 
-Copy the environment example only for a new setup. Keep the resulting file private. The example explicitly enables local development mode. Never expose that mode publicly.
-
-Initialize a new local database from `backend`:
+For a **new** local SQLite database, initialize the schema from `backend`. Skip initialization if you already have data. Existing schemas require a backup and the appropriate [migration procedure](docs/PHASE10B_DEPLOYMENT_SECURITY.md#configuration-and-migration).
 
 ```powershell
 Set-Location backend
-$code = @'
-from pathlib import Path
-from sqlalchemy.engine import make_url
-from app.config import settings
-from app.database import initialize_database
-url = make_url(settings.database_url)
-assert url.get_backend_name() == "sqlite"
-with Path(url.database).open("xb"):
-    pass
-initialize_database()
-'@
-$code | & ..\.venv\Scripts\python.exe -
+..\.venv\Scripts\python.exe -c "from app.config import settings; from sqlalchemy.engine import make_url; from app.database import initialize_database; assert make_url(settings.database_url).get_backend_name() == 'sqlite'; initialize_database()"
 $env:INVOICEGUARD_MODE = "development"
 ..\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-In another terminal, from `frontend`:
+In another terminal, from `frontend`, run `npm.cmd run dev`. Open [localhost:5173](http://127.0.0.1:5173). Development mode is for loopback use only.
 
-```powershell
-npm.cmd run dev
-```
+For optional live extraction **locally**, obtain your own authorized Gemini API key from Google AI Studio and set `GEMINI_API_KEY` privately in `backend/.env`. The configured model is `gemini-3.5-flash-lite`. Restart the backend and upload only a synthetic document when you have authorized the provider request and checked quota and billing. Development mode does not enforce the production extraction budget. Never put credentials in Vite variables or commit environment files.
 
-Open [the local interface](http://127.0.0.1:5173) or [API health](http://127.0.0.1:8000/health). On macOS or Linux use `.venv/bin/python` and `npm` with the equivalent commands. Windows is the verified development platform.
+## How I checked it works
 
-For an existing database, stop writers, back it up and follow the [security migration instructions](docs/PHASE10B_DEPLOYMENT_SECURITY.md#configuration-and-migration). Initialization creates missing tables and does not migrate existing schemas.
+The latest recorded regression baseline is **375 backend and 23 frontend tests, 398 total**. TypeScript, ESLint, production build and dependency checks passed. Automated tests used isolated databases and mocked provider responses. [Verification log](docs/VERIFICATION_LOG.md) and [extended test matrix](docs/EXTENDED_TEST_MATRIX.md) contain detailed evidence.
 
-### Prepared demonstration and access
+[Live Gemini verification](docs/PHASE10A_LIVE_REPORT.md) used eight authorized attempts. Five normalized successfully, one was partial and two returned HTTP 503. SYN-009 matched six line items, SYN-010 retained a missing invoice number, and SYN-011 preserved the incorrect printed total of 125 and was blocked. A quotation produced partial invoice-shaped data, and two blurred fields were overconfidently extracted. The clerk withheld confirmation. The runner initially missed the repeated-failure stop condition and was corrected afterward. These synthetic results do not establish general accuracy.
 
-Open Upload invoice and choose a prepared synthetic example. Review each field, save and validate, then confirm approval when eligible. Load the duplicate after approving the valid example to see the block. The discrepancy and missing-information examples demonstrate blocked readiness. Prepared data makes no Gemini requests.
+In the [live SYN-007 screenshot](docs/phase10a/SYN-007-review-before.png), **0/22** means no fields had been confirmed by a person yet. The separate [ground-truth comparison](docs/phase10a/FIELD_AUDIT.md) found **22/22** matching values and statuses. Live browser automation stopped before saving; an offline replay completed the review.
 
-Production mode requires a backend-only `DEMO_ACCESS_CODE` of at least 16 characters, HTTPS, an initialized database and explicit `ALLOWED_ORIGINS` for a separate frontend. Use a random code and share it privately. Each sign-in creates a new workspace. The token stays in browser memory and expires. Refresh requires sign-in again.
+Manual review and [hosted browser checks](docs/screenshots/phase10d-hosted/report.json) covered prepared approval, blocked arithmetic, missing information and duplicates. The browser run reported no console errors and one failed request whose cause was not captured. Refreshing loses the in-memory session; signing in again creates a separate workspace. PostgreSQL retains earlier records. In a separate manual check before live extraction was enabled, the hosted application displayed the extraction budget exhausted message with the budget set to zero. This observation was reported by the project author.
 
-For local production-mode testing, use a trusted local HTTPS certificate with Uvicorn's `--ssl-keyfile` and `--ssl-certfile` options, set `INVOICEGUARD_MODE=production`, configure the code and allow the frontend origin. Set the public HTTPS API origin in `frontend/.env.local` as `VITE_API_BASE_URL`. Never put secrets in Vite variables.
-
-Optional live extraction requires separate authorization, a server-side `GEMINI_API_KEY`, and explicitly configured `EXTRACTION_BUDGET` and `SESSION_EXTRACTION_LIMIT`. Production defaults both to zero. No further live requests are authorized for this project. See [deployment and security](docs/PHASE10B_DEPLOYMENT_SECURITY.md).
-
-### Run checks
-
-From the repository root:
+To rerun the local checks from the repository root:
 
 ```powershell
 Set-Location backend
@@ -98,32 +123,16 @@ npm.cmd test
 npm.cmd run build
 ```
 
-## How I checked it works
-
-The latest regression run passed **375 backend tests and 23 frontend tests**, for **398 total**. TypeScript, ESLint, the production build and dependency checks passed. The project includes 20 synthetic invoice fixtures with independent ground truth.
-
-Automated tests use isolated databases and mocked provider responses. They cover financial discrepancies, duplicate blocking, review, approval and security isolation. [Edge security evidence](docs/screenshots/phase10b-security/report.json) records a separate browser workflow using prepared examples.
-
-[Phase 10A live verification](docs/PHASE10A_LIVE_REPORT.md) used eight authorized attempts. Five responses normalized successfully, one was partial and two returned HTTP 503. Multi-page extraction matched the tested fields. A missing invoice number and a printed incorrect total remained blocked. The quotation produced partial invoice-shaped data, and two blurred fields were overconfidently extracted. The live frontend review stopped before saving; an offline replay completed it.
-
-The live runner initially stopped only on consecutive failures. It should have stopped after the second 503, before two subsequent requests. The stop condition was corrected and regression-tested. Extraction accuracy is not guaranteed.
-
-See the [complete verification log](docs/VERIFICATION_LOG.md), [extended test matrix](docs/EXTENDED_TEST_MATRIX.md) and [design decisions](docs/DESIGN_DECISIONS.md).
-
-Repository preparation and publication steps are in [Phase 10C](docs/PHASE10C_REPOSITORY_PREPARATION.md).
-
 ## How I used AI tools
 
-I used ChatGPT for iterative planning, requirements and architecture discussions. Codex generated and revised implementation, tests and documentation, ran checks and investigated failures. I supplied requirements, made scope and approval decisions, and reviewed the work through manual observations and staged verification. The code includes AI-generated work. The verification records distinguish automated checks, live provider results and manual review.
+I used ChatGPT for requirements and architecture discussions and Codex for implementation, tests, debugging and documentation. I set the scope, authorized live attempts and reviewed the results. The [live field audit](docs/phase10a/FIELD_AUDIT.md) and verification log distinguish provider output from mocked tests and manual checks.
 
-AI conversation transcripts: **Pending — add actual transcript links here.**
+AI transcripts — **pending**. Add authentic, privacy-reviewed ChatGPT and Codex transcript references here when available.
 
 ## What I'd do next with more time
 
-Add independent document classification and improve uncertainty handling. Integrate supplier master data and council-wide duplicate history with individual identities and role-based authorization. Evaluate credit notes, more complex financial structures and broader real-world invoices. Add monitoring, retention controls and operational security. PostgreSQL runtime and hosted HTTPS proxy verification remain release gates. Shared access codes and session-local histories are suitable for a limited demo.
+I would add independent document classification, evaluate uncertainty on representative consented documents, and integrate authoritative supplier and council-wide duplicate records. I would also preserve authenticated sessions across page refreshes with appropriate security controls. Individual identities, retention controls and monitoring would be needed for operational use. Shared demo access and session-local history are limited to this prototype.
 
-## Demo: <link to a 3–5 minute video>
+## Demo: \<link to a 3–5 minute video>
 
-Video link: **Pending — add the recorded demo URL here.**
-
-Live deployment: **Pending successful deployment verification.**
+Video — **pending recording and URL**. Repository — [invoice-guard](https://github.com/GanjiManogna/invoice-guard).

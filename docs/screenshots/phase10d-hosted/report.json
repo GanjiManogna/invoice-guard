@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "HTTPS login and dashboard",
+    "Prepared review and approval",
+    "Incorrect calculation blocked",
+    "Missing information blocked",
+    "Duplicate invoice blocked",
+    "Mobile document and review views",
+    "Refresh returns to sign-in (in-memory token)"
+  ],
+  "console_errors": 0,
+  "page_errors": 0,
+  "failed_requests": 1,
+  "provider_requests": 0,
+  "result": "passed"
+}

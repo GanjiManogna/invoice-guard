@@ -1,6 +1,16 @@
 # Questions and assumptions
 
-## Customer questions
+## Questions submitted to SmartDocs on 16 December
+
+The team has not responded yet. The questions below are the original submitted wording.
+
+1. Does the council receive invoices in a single currency and tax format, or should the tool support multiple currencies and formats?
+2. What information should determine whether an invoice is a duplicate? Would the combination of supplier and invoice number be sufficient, or should we also compare amounts, dates and previous payment records?
+3. Should the clerk be able to correct extracted fields before approval, and should those corrections be recorded for auditing?
+4. Are there any restrictions on sending invoice documents to external AI services, considering that they may contain sensitive supplier and financial information?
+5. Should approval in this prototype mean marking an invoice as verified for further processing, rather than initiating an actual payment?
+
+## Additional working questions
 
 - Which invoice formats, languages, currencies, and maximum page counts must be supported?
 - What fields and evidence must a clerk verify before approval?
