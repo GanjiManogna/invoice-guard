@@ -1,0 +1,36 @@
+{
+  "id": "SYN-007",
+  "filename": "SYN-007.pdf",
+  "expected": {
+    "vendor_name": "Harbour Paper Works",
+    "invoice_number": "LAY-007",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "66",
+    "tax_amount": "13.20",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "79.20",
+    "line_items": [
+      {
+        "description": "Archive box",
+        "quantity": "2",
+        "unit_price": "15",
+        "amount": "30"
+      },
+      {
+        "description": "Folder pack",
+        "quantity": "3",
+        "unit_price": "8",
+        "amount": "24"
+      },
+      {
+        "description": "Label roll",
+        "quantity": "1",
+        "unit_price": "12",
+        "amount": "12"
+      }
+    ]
+  }
+}

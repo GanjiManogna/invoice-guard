@@ -1,0 +1,283 @@
+{
+  "fixture": "SYN-009",
+  "model": "gemini-3.5-flash-lite",
+  "attempts": 1,
+  "http_statuses": [
+    200
+  ],
+  "duration_seconds": 9.297,
+  "outcome": "successful",
+  "error_category": null,
+  "provider_error_categories": [],
+  "extracted": {
+    "vendor_name": {
+      "value": "Cedar Civic Materials",
+      "status": "extracted",
+      "source_text": "Cedar Civic Materials",
+      "page_number": 1,
+      "note": null
+    },
+    "invoice_number": {
+      "value": "LAY-009",
+      "status": "extracted",
+      "source_text": "Invoice: LAY-009",
+      "page_number": 1,
+      "note": null
+    },
+    "invoice_date": {
+      "value": "2026-12-01",
+      "status": "extracted",
+      "source_text": "Date: 2026-12-01",
+      "page_number": 1,
+      "note": null
+    },
+    "due_date": {
+      "value": "2026-12-31",
+      "status": "extracted",
+      "source_text": "Due: 2026-12-31",
+      "page_number": 1,
+      "note": null
+    },
+    "currency": {
+      "value": "GBP",
+      "status": "extracted",
+      "source_text": "GBP",
+      "page_number": 1,
+      "note": null
+    },
+    "line_items": {
+      "status": "extracted",
+      "items": [
+        {
+          "line_item_id": "ddbb7369-7472-40d1-9b15-ef523ebf6c83",
+          "original_position": 1,
+          "description": {
+            "value": "Binder",
+            "status": "extracted",
+            "source_text": "Binder",
+            "page_number": 1,
+            "note": null
+          },
+          "quantity": {
+            "value": "2",
+            "status": "extracted",
+            "source_text": "2",
+            "page_number": 1,
+            "note": null
+          },
+          "unit_price": {
+            "value": "10",
+            "status": "extracted",
+            "source_text": "10",
+            "page_number": 1,
+            "note": null
+          },
+          "amount": {
+            "value": "20",
+            "status": "extracted",
+            "source_text": "20",
+            "page_number": 1,
+            "note": null
+          }
+        },
+        {
+          "line_item_id": "08173061-ec94-4a6f-9e8e-a2410860719e",
+          "original_position": 2,
+          "description": {
+            "value": "Divider",
+            "status": "extracted",
+            "source_text": "Divider",
+            "page_number": 1,
+            "note": null
+          },
+          "quantity": {
+            "value": "3",
+            "status": "extracted",
+            "source_text": "3",
+            "page_number": 1,
+            "note": null
+          },
+          "unit_price": {
+            "value": "4",
+            "status": "extracted",
+            "source_text": "4",
+            "page_number": 1,
+            "note": null
+          },
+          "amount": {
+            "value": "12",
+            "status": "extracted",
+            "source_text": "12",
+            "page_number": 1,
+            "note": null
+          }
+        },
+        {
+          "line_item_id": "39f9003f-aaa3-40bb-91be-88cf76bcb79b",
+          "original_position": 3,
+          "description": {
+            "value": "Tray",
+            "status": "extracted",
+            "source_text": "Tray",
+            "page_number": 1,
+            "note": null
+          },
+          "quantity": {
+            "value": "1",
+            "status": "extracted",
+            "source_text": "1",
+            "page_number": 1,
+            "note": null
+          },
+          "unit_price": {
+            "value": "18",
+            "status": "extracted",
+            "source_text": "18",
+            "page_number": 1,
+            "note": null
+          },
+          "amount": {
+            "value": "18",
+            "status": "extracted",
+            "source_text": "18",
+            "page_number": 1,
+            "note": null
+          }
+        },
+        {
+          "line_item_id": "0d5b19ff-f849-48ff-b7eb-794a77f05a27",
+          "original_position": 4,
+          "description": {
+            "value": "Folder",
+            "status": "extracted",
+            "source_text": "Folder",
+            "page_number": 2,
+            "note": null
+          },
+          "quantity": {
+            "value": "4",
+            "status": "extracted",
+            "source_text": "4",
+            "page_number": 2,
+            "note": null
+          },
+          "unit_price": {
+            "value": "3",
+            "status": "extracted",
+            "source_text": "3",
+            "page_number": 2,
+            "note": null
+          },
+          "amount": {
+            "value": "12",
+            "status": "extracted",
+            "source_text": "12",
+            "page_number": 2,
+            "note": null
+          }
+        },
+        {
+          "line_item_id": "2db7eb85-1229-43a2-9dd5-8f5f399e59c2",
+          "original_position": 5,
+          "description": {
+            "value": "Label pack",
+            "status": "extracted",
+            "source_text": "Label pack",
+            "page_number": 2,
+            "note": null
+          },
+          "quantity": {
+            "value": "2",
+            "status": "extracted",
+            "source_text": "2",
+            "page_number": 2,
+            "note": null
+          },
+          "unit_price": {
+            "value": "5",
+            "status": "extracted",
+            "source_text": "5",
+            "page_number": 2,
+            "note": null
+          },
+          "amount": {
+            "value": "10",
+            "status": "extracted",
+            "source_text": "10",
+            "page_number": 2,
+            "note": null
+          }
+        },
+        {
+          "line_item_id": "a2ff2217-fdf3-4c12-a0e1-0c440eac17e2",
+          "original_position": 6,
+          "description": {
+            "value": "Clip box",
+            "status": "extracted",
+            "source_text": "Clip box",
+            "page_number": 2,
+            "note": null
+          },
+          "quantity": {
+            "value": "2",
+            "status": "extracted",
+            "source_text": "2",
+            "page_number": 2,
+            "note": null
+          },
+          "unit_price": {
+            "value": "6",
+            "status": "extracted",
+            "source_text": "6",
+            "page_number": 2,
+            "note": null
+          },
+          "amount": {
+            "value": "12",
+            "status": "extracted",
+            "source_text": "12",
+            "page_number": 2,
+            "note": null
+          }
+        }
+      ]
+    },
+    "subtotal": {
+      "value": "84",
+      "status": "extracted",
+      "source_text": "Net amount GBP 84",
+      "page_number": 2,
+      "note": null
+    },
+    "tax_amount": {
+      "value": "16.80",
+      "status": "extracted",
+      "source_text": "VAT GBP 16.80",
+      "page_number": 2,
+      "note": null
+    },
+    "discount_amount": {
+      "value": "0",
+      "status": "extracted",
+      "source_text": "Discount GBP 0",
+      "page_number": 2,
+      "note": null
+    },
+    "additional_charges": {
+      "value": "0",
+      "status": "extracted",
+      "source_text": "Additional charges GBP 0",
+      "page_number": 2,
+      "note": null
+    },
+    "total_amount": {
+      "value": "100.80",
+      "status": "extracted",
+      "source_text": "Total GBP 100.80",
+      "page_number": 2,
+      "note": null
+    }
+  },
+  "structured_failure": null,
+  "normalization_issue_codes": []
+}

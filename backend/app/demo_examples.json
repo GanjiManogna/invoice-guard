@@ -1,0 +1,77 @@
+{
+  "valid": {
+    "filename": "SYN-001.pdf",
+    "expected": {
+      "vendor_name": "Example Lantern Supplies",
+      "invoice_number": "SIM-001",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-31",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Lantern",
+          "quantity": "2",
+          "unit_price": "100",
+          "amount": "200"
+        },
+        {
+          "description": "Bracket",
+          "quantity": "1",
+          "unit_price": "300",
+          "amount": "300"
+        }
+      ],
+      "subtotal": "500",
+      "tax_amount": "100",
+      "discount_amount": "0",
+      "additional_charges": "0",
+      "total_amount": "600"
+    }
+  },
+  "financial-discrepancy": {
+    "filename": "SYN-004.pdf",
+    "expected": {
+      "vendor_name": "Example Lantern Supplies",
+      "invoice_number": "SIM-004",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-31",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Fixture",
+          "quantity": "3",
+          "unit_price": "250",
+          "amount": "700"
+        }
+      ],
+      "subtotal": "700",
+      "tax_amount": "126",
+      "discount_amount": "0",
+      "additional_charges": "0",
+      "total_amount": "826"
+    }
+  },
+  "missing-information": {
+    "filename": "SYN-003.pdf",
+    "expected": {
+      "vendor_name": "Example Lantern Supplies",
+      "invoice_number": "SIM-003",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-31",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Cable",
+          "quantity": "4",
+          "unit_price": "25",
+          "amount": "100"
+        }
+      ],
+      "subtotal": "100",
+      "tax_amount": null,
+      "discount_amount": null,
+      "additional_charges": null,
+      "total_amount": "100"
+    }
+  }
+}

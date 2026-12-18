@@ -1,0 +1,1 @@
+PASS extended UI checks with mocked extraction and isolated SQLite

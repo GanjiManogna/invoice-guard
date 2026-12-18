@@ -1,0 +1,8 @@
+{
+  "fixture": "SYN-007",
+  "upload_http_status": 201,
+  "review_saved": false,
+  "approved": false,
+  "invoice_id": "1a928961-6bd6-4140-b36b-70ca72a5ce30",
+  "error": "browser_workflow_incomplete"
+}

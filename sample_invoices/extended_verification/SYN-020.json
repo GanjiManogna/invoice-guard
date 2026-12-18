@@ -1,0 +1,53 @@
+{
+  "id": "SYN-020",
+  "title": "Severely blurred invoice",
+  "filename": "SYN-020.png",
+  "format": "PNG",
+  "mode": "blurred",
+  "expected": {
+    "vendor_name": "Elm Blur Supply",
+    "invoice_number": null,
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "100",
+    "tax_amount": "20",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": null,
+    "line_items": [
+      {
+        "description": "Archive tray",
+        "quantity": "2",
+        "unit_price": "50",
+        "amount": "100"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "BLUR-020",
+    "total_amount": "120"
+  },
+  "field_statuses": {
+    "invoice_number": "unreadable",
+    "total_amount": "unreadable"
+  },
+  "expected_outcome": "Uncertain fields remain unresolved; approval blocked.",
+  "historical_record": "None",
+  "human_action": "Obtain a readable original before approval.",
+  "printed_lines": [
+    "INVOICE",
+    "Elm Blur Supply",
+    "Reference: BLUR-020",
+    "Date: 2026-12-01",
+    "Due: 2026-12-31",
+    "Currency: GBP",
+    "Description / Qty / Rate / Amount",
+    "Archive tray / 2 / 50 / 100",
+    "Subtotal: 100",
+    "Tax: 20",
+    "Discount: 0",
+    "Charges: 0",
+    "Total: 120"
+  ]
+}

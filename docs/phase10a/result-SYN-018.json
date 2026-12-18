@@ -1,0 +1,125 @@
+{
+  "fixture": "SYN-018",
+  "model": "gemini-3.5-flash-lite",
+  "attempts": 1,
+  "http_statuses": [
+    200
+  ],
+  "duration_seconds": 7.047,
+  "outcome": "partial",
+  "error_category": null,
+  "provider_error_categories": [],
+  "extracted": {
+    "vendor_name": {
+      "value": "Birch Quotation Studio",
+      "status": "extracted",
+      "source_text": "Birch Quotation Studio",
+      "page_number": 1,
+      "note": null
+    },
+    "invoice_number": {
+      "value": null,
+      "status": "not_present",
+      "source_text": null,
+      "page_number": null,
+      "note": null
+    },
+    "invoice_date": {
+      "value": null,
+      "status": "not_present",
+      "source_text": null,
+      "page_number": null,
+      "note": null
+    },
+    "due_date": {
+      "value": null,
+      "status": "not_present",
+      "source_text": null,
+      "page_number": null,
+      "note": null
+    },
+    "currency": {
+      "value": "GBP",
+      "status": "extracted",
+      "source_text": "GBP",
+      "page_number": 1,
+      "note": null
+    },
+    "line_items": {
+      "status": "partial",
+      "items": [
+        {
+          "line_item_id": "096fcb9c-715c-4641-8f55-78dc5c1c56d7",
+          "original_position": 1,
+          "description": {
+            "value": "Sample stand",
+            "status": "extracted",
+            "source_text": "Sample stand",
+            "page_number": 1,
+            "note": null
+          },
+          "quantity": {
+            "value": "2",
+            "status": "extracted",
+            "source_text": "2",
+            "page_number": 1,
+            "note": null
+          },
+          "unit_price": {
+            "value": "30",
+            "status": "extracted",
+            "source_text": "30",
+            "page_number": 1,
+            "note": null
+          },
+          "amount": {
+            "value": null,
+            "status": "not_present",
+            "source_text": null,
+            "page_number": null,
+            "note": null
+          }
+        }
+      ]
+    },
+    "subtotal": {
+      "value": null,
+      "status": "not_present",
+      "source_text": null,
+      "page_number": null,
+      "note": null
+    },
+    "tax_amount": {
+      "value": null,
+      "status": "not_present",
+      "source_text": null,
+      "page_number": null,
+      "note": null
+    },
+    "discount_amount": {
+      "value": null,
+      "status": "not_present",
+      "source_text": null,
+      "page_number": null,
+      "note": null
+    },
+    "additional_charges": {
+      "value": null,
+      "status": "not_present",
+      "source_text": null,
+      "page_number": null,
+      "note": null
+    },
+    "total_amount": {
+      "value": "72",
+      "status": "extracted",
+      "source_text": "GBP 72",
+      "page_number": 1,
+      "note": null
+    }
+  },
+  "structured_failure": null,
+  "normalization_issue_codes": [
+    "INVALID_LINE_ITEM_COLLECTION"
+  ]
+}

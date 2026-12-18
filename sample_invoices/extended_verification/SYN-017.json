@@ -1,0 +1,47 @@
+{
+  "id": "SYN-017",
+  "title": "Different currency",
+  "filename": "SYN-017.pdf",
+  "format": "PDF",
+  "mode": "pdf",
+  "expected": {
+    "vendor_name": "Amber Euro Studio",
+    "invoice_number": "EUR-017",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "EUR",
+    "subtotal": "100",
+    "tax_amount": "20",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "120",
+    "line_items": [
+      {
+        "description": "Archive tray",
+        "quantity": "2",
+        "unit_price": "50",
+        "amount": "100"
+      }
+    ]
+  },
+  "printed": {},
+  "field_statuses": {},
+  "expected_outcome": "Preserve EUR amounts without conversion.",
+  "historical_record": "None",
+  "human_action": "Review all fields",
+  "printed_lines": [
+    "INVOICE",
+    "Amber Euro Studio",
+    "Reference: EUR-017",
+    "Date: 2026-12-01",
+    "Due: 2026-12-31",
+    "Currency: EUR",
+    "Description / Qty / Rate / Amount",
+    "Archive tray / 2 / 50 / 100",
+    "Subtotal: 100",
+    "Tax: 20",
+    "Discount: 0",
+    "Charges: 0",
+    "Total: 120"
+  ]
+}

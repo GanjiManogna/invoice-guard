@@ -1,0 +1,49 @@
+{
+  "id": "SYN-010",
+  "title": "Missing invoice number",
+  "filename": "SYN-010.pdf",
+  "format": "PDF",
+  "mode": "pdf",
+  "expected": {
+    "vendor_name": "North Quay Paper",
+    "invoice_number": null,
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "100",
+    "tax_amount": "20",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "120",
+    "line_items": [
+      {
+        "description": "Archive tray",
+        "quantity": "2",
+        "unit_price": "50",
+        "amount": "100"
+      }
+    ]
+  },
+  "printed": {},
+  "field_statuses": {
+    "invoice_number": "not_present"
+  },
+  "expected_outcome": "Required identity missing; approval blocked.",
+  "historical_record": "None",
+  "human_action": "Review all fields",
+  "printed_lines": [
+    "INVOICE",
+    "North Quay Paper",
+    "Reference: ",
+    "Date: 2026-12-01",
+    "Due: 2026-12-31",
+    "Currency: GBP",
+    "Description / Qty / Rate / Amount",
+    "Archive tray / 2 / 50 / 100",
+    "Subtotal: 100",
+    "Tax: 20",
+    "Discount: 0",
+    "Charges: 0",
+    "Total: 120"
+  ]
+}

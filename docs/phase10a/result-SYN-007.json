@@ -1,0 +1,187 @@
+{
+  "fixture": "SYN-007",
+  "model": "gemini-3.5-flash-lite",
+  "attempts": 1,
+  "http_statuses": [
+    200
+  ],
+  "duration_seconds": 6.328,
+  "outcome": "successful",
+  "error_category": null,
+  "provider_error_categories": [],
+  "extracted": {
+    "vendor_name": {
+      "value": "Harbour Paper Works",
+      "status": "extracted",
+      "source_text": "Harbour Paper Works",
+      "page_number": 1,
+      "note": null
+    },
+    "invoice_number": {
+      "value": "LAY-007",
+      "status": "extracted",
+      "source_text": "LAY-007",
+      "page_number": 1,
+      "note": null
+    },
+    "invoice_date": {
+      "value": "2026-12-01",
+      "status": "extracted",
+      "source_text": "2026-12-01",
+      "page_number": 1,
+      "note": null
+    },
+    "due_date": {
+      "value": "2026-12-31",
+      "status": "extracted",
+      "source_text": "2026-12-31",
+      "page_number": 1,
+      "note": null
+    },
+    "currency": {
+      "value": "GBP",
+      "status": "extracted",
+      "source_text": "GBP",
+      "page_number": 1,
+      "note": null
+    },
+    "line_items": {
+      "status": "extracted",
+      "items": [
+        {
+          "line_item_id": "3c5d280b-74e3-4da6-ba7b-981c506b2b5d",
+          "original_position": 1,
+          "description": {
+            "value": "Archive box",
+            "status": "extracted",
+            "source_text": "Archive box",
+            "page_number": 1,
+            "note": null
+          },
+          "quantity": {
+            "value": "2",
+            "status": "extracted",
+            "source_text": "2",
+            "page_number": 1,
+            "note": null
+          },
+          "unit_price": {
+            "value": "15",
+            "status": "extracted",
+            "source_text": "15",
+            "page_number": 1,
+            "note": null
+          },
+          "amount": {
+            "value": "30",
+            "status": "extracted",
+            "source_text": "30",
+            "page_number": 1,
+            "note": null
+          }
+        },
+        {
+          "line_item_id": "f61317ae-6c11-4f72-934c-3014a80cb066",
+          "original_position": 2,
+          "description": {
+            "value": "Folder pack",
+            "status": "extracted",
+            "source_text": "Folder pack",
+            "page_number": 1,
+            "note": null
+          },
+          "quantity": {
+            "value": "3",
+            "status": "extracted",
+            "source_text": "3",
+            "page_number": 1,
+            "note": null
+          },
+          "unit_price": {
+            "value": "8",
+            "status": "extracted",
+            "source_text": "8",
+            "page_number": 1,
+            "note": null
+          },
+          "amount": {
+            "value": "24",
+            "status": "extracted",
+            "source_text": "24",
+            "page_number": 1,
+            "note": null
+          }
+        },
+        {
+          "line_item_id": "a7a0d6ce-3bb3-45a2-9ef4-bec88a02251f",
+          "original_position": 3,
+          "description": {
+            "value": "Label roll",
+            "status": "extracted",
+            "source_text": "Label roll",
+            "page_number": 1,
+            "note": null
+          },
+          "quantity": {
+            "value": "1",
+            "status": "extracted",
+            "source_text": "1",
+            "page_number": 1,
+            "note": null
+          },
+          "unit_price": {
+            "value": "12",
+            "status": "extracted",
+            "source_text": "12",
+            "page_number": 1,
+            "note": null
+          },
+          "amount": {
+            "value": "12",
+            "status": "extracted",
+            "source_text": "12",
+            "page_number": 1,
+            "note": null
+          }
+        }
+      ]
+    },
+    "subtotal": {
+      "value": "66",
+      "status": "extracted",
+      "source_text": "Net amount GBP 66",
+      "page_number": 1,
+      "note": null
+    },
+    "tax_amount": {
+      "value": "13.20",
+      "status": "extracted",
+      "source_text": "VAT GBP 13.20",
+      "page_number": 1,
+      "note": null
+    },
+    "discount_amount": {
+      "value": "0",
+      "status": "extracted",
+      "source_text": "Discount GBP 0",
+      "page_number": 1,
+      "note": null
+    },
+    "additional_charges": {
+      "value": "0",
+      "status": "extracted",
+      "source_text": "Additional charges GBP 0",
+      "page_number": 1,
+      "note": null
+    },
+    "total_amount": {
+      "value": "79.20",
+      "status": "extracted",
+      "source_text": "Total GBP 79.20",
+      "page_number": 1,
+      "note": null
+    }
+  },
+  "structured_failure": null,
+  "normalization_issue_codes": []
+}

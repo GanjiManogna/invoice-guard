@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "invalid access code rejected",
+    "valid code opens workspace",
+    "prepared valid invoice reviewed, validated and approved",
+    "duplicate blocked within workspace",
+    "financial discrepancy displayed",
+    "missing information example displayed",
+    "logout returns to access screen",
+    "expired server session returns to access screen"
+  ],
+  "provider_requests": 0
+}

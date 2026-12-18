@@ -1,0 +1,46 @@
+const findings: Record<string, string> = {
+  LINE_AMOUNT_MISMATCH: 'Incorrect line item amount',
+  SUBTOTAL_MISMATCH: 'Subtotal does not match line items',
+  TOTAL_MISMATCH: 'Invoice total does not match',
+  DUPLICATE_FILE_APPROVED: 'Invoice already approved',
+  DUPLICATE_IDENTITY_APPROVED: 'Matching invoice already approved',
+  DUPLICATE_FILE_DRAFT: 'Document already in a draft',
+  DUPLICATE_IDENTITY_DRAFT: 'Matching invoice in a draft',
+  POSSIBLE_DUPLICATE_APPROVED: 'Possible duplicate invoice',
+  POSSIBLE_DUPLICATE_DRAFT: 'Possible duplicate invoice',
+  PREVIOUS_EXTRACTION_FAILED: 'Previous extraction failed',
+  REQUIRED_FIELD_MISSING: 'Required information is missing',
+  FIELD_REVIEW_REQUIRED: 'A field needs review',
+  INVALID_FINANCIAL_VALUE: 'Invalid financial value',
+  NUMERIC_VALUE_UNSUPPORTED: 'Value is outside supported limits',
+  UNSUPPORTED_CURRENCY: 'Currency needs review',
+  FUTURE_INVOICE_DATE: 'Invoice date is in the future',
+  DUE_DATE_MISSING: 'Due date is missing',
+  DUE_DATE_UNRESOLVED: 'Due date needs review',
+  DUE_DATE_BEFORE_INVOICE_DATE: 'Due date precedes invoice date',
+  INVOICE_OVERDUE: 'Invoice is overdue',
+  LINE_ITEM_COLLECTION_INCOMPLETE: 'Line items are incomplete',
+  LINE_ITEM_LIMIT_EXCEEDED: 'Too many line items',
+  DESCRIPTION_REVIEW_RECOMMENDED: 'Line description needs review',
+  NEGATIVE_AMOUNT: 'Negative value needs review',
+  ZERO_QUANTITY: 'Line quantity is zero',
+  ZERO_PRICED_LINE_ITEM: 'Line has a zero price or amount',
+  SUBTOTAL_RECONCILIATION_UNAVAILABLE: 'Subtotal cannot be checked',
+  TOTAL_RECONCILIATION_UNAVAILABLE: 'Total cannot be checked',
+  DISCOUNT_EXCEEDS_SUBTOTAL: 'Discount exceeds subtotal',
+  ZERO_INVOICE_TOTAL: 'Invoice total is zero',
+  ROUNDING_DIFFERENCE: 'Small rounding difference',
+  INVALID_REVIEWED_INVOICE: 'Reviewed information is invalid',
+  REVIEW_DATA_MISSING: 'Review information is missing',
+  REVIEW_INTEGRITY_INVALID: 'Review information needs correction',
+  DUPLICATE_CHECKS_INCOMPLETE: 'Duplicate checks are incomplete',
+  LIFECYCLE_NOT_DRAFT: 'This record is no longer an active draft',
+}
+export function findingLabel(code: string) { return findings[code] ?? 'Check needs attention' }
+export const readinessLabels: Record<string, string> = {
+  blocked: 'Blocked', needs_review: 'Needs review', ready: 'Ready for approval', not_applicable: 'Not applicable',
+}
+export function matchLabel(value: string) {
+  return ({ exact_file: 'Same document', invoice_identity: 'Same supplier and invoice number',
+    possible_duplicate: 'Same supplier, date, currency and total' } as Record<string, string>)[value] ?? 'Other match'
+}

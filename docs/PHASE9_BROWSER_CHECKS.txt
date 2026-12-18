@@ -1,0 +1,22 @@
+PASS UI-01, UI-02 selection does not extract
+PASS UI-03 invalid selections
+PASS UI-REG-01 review progress reflects explicit confirmations
+PASS UI-REG-10 repeated approval clicks submit once
+PASS UI-04, UI-05, UI-07, UI-08, UI-10, UI-15, UI-16 clean workflow
+PASS UI-11 printed discrepancy blocked
+PASS UI-12, UI-14 approved conflict and discard
+PASS UI-09 missing values and explicit non-applicability
+PASS UI-06 provider failure
+PASS UI-14 retained draft revalidation
+PASS UI-13 finding-specific acknowledgement
+PASS UI-18 hash mismatch and matching reselection without extraction
+PASS UI-REG-04, UI-REG-05 failed save and failed validation retain correct state
+PASS UI-05 partial, UI-08 correction reason, UI-19 unsaved navigation
+PASS UI-17 stale save preserves local values for inspection
+PASS UI-REG-03, UI-REG-09 obsolete reads and document isolation
+PASS UI-07 native image preview
+PASS UI-REG-06 ambiguous upload failure offers history without retry
+PASS UI-REG-07 concurrent approval makes stale workspace read-only
+PASS UI-01 history search and lifecycle filtering
+PASS UI-20 responsive widths and keyboard dialog
+Browser checks completed with mocked provider and temporary SQLite.

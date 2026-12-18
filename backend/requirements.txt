@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+SQLAlchemy
+psycopg[binary]
+google-genai
+python-dotenv
+pytest
+httpx

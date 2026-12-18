@@ -1,0 +1,2447 @@
+[
+  {
+    "fixture": "SYN-007",
+    "format": ".pdf",
+    "upload_http_status": 201,
+    "sha256": "8b168c2112b7557435d54265c805b4fe8e4f4ab2b20698906a0a3815988e2dc3",
+    "provider": {
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "http_statuses": [
+        200
+      ],
+      "duration_seconds": 6.328,
+      "outcome": "successful",
+      "error_category": null,
+      "provider_error_categories": []
+    },
+    "comparison": {
+      "fields": {
+        "vendor_name": {
+          "expected": "Harbour Paper Works",
+          "actual": "Harbour Paper Works",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_number": {
+          "expected": "LAY-007",
+          "actual": "LAY-007",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_date": {
+          "expected": "2026-12-01",
+          "actual": "2026-12-01",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "due_date": {
+          "expected": "2026-12-31",
+          "actual": "2026-12-31",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "currency": {
+          "expected": "GBP",
+          "actual": "GBP",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "subtotal": {
+          "expected": "66",
+          "actual": "66",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "tax_amount": {
+          "expected": "13.20",
+          "actual": "13.20",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "discount_amount": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "additional_charges": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "total_amount": {
+          "expected": "79.20",
+          "actual": "79.20",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].description": {
+          "expected": "Archive box",
+          "actual": "Archive box",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].quantity": {
+          "expected": "2",
+          "actual": "2",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].unit_price": {
+          "expected": "15",
+          "actual": "15",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].amount": {
+          "expected": "30",
+          "actual": "30",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[1].description": {
+          "expected": "Folder pack",
+          "actual": "Folder pack",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[1].quantity": {
+          "expected": "3",
+          "actual": "3",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[1].unit_price": {
+          "expected": "8",
+          "actual": "8",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[1].amount": {
+          "expected": "24",
+          "actual": "24",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[2].description": {
+          "expected": "Label roll",
+          "actual": "Label roll",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[2].quantity": {
+          "expected": "1",
+          "actual": "1",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[2].unit_price": {
+          "expected": "12",
+          "actual": "12",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[2].amount": {
+          "expected": "12",
+          "actual": "12",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        }
+      },
+      "mismatches": [],
+      "source_evidence": {
+        "vendor_name": {
+          "text": "Harbour Paper Works",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "invoice_number": {
+          "text": "LAY-007",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "invoice_date": {
+          "text": "2026-12-01",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "due_date": {
+          "text": "2026-12-31",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "currency": {
+          "text": "GBP",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "subtotal": {
+          "text": "Net amount GBP 66",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "tax_amount": {
+          "text": "VAT GBP 13.20",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "discount_amount": {
+          "text": "Discount GBP 0",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "additional_charges": {
+          "text": "Additional charges GBP 0",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "total_amount": {
+          "text": "Total GBP 79.20",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].description": {
+          "text": "Archive box",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].quantity": {
+          "text": "2",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].unit_price": {
+          "text": "15",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].amount": {
+          "text": "30",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[1].description": {
+          "text": "Folder pack",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[1].quantity": {
+          "text": "3",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[1].unit_price": {
+          "text": "8",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[1].amount": {
+          "text": "24",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[2].description": {
+          "text": "Label roll",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[2].quantity": {
+          "text": "1",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[2].unit_price": {
+          "text": "12",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[2].amount": {
+          "text": "12",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        }
+      },
+      "line_items_expected": 3,
+      "line_items_actual": 3,
+      "extra_line_items": 0
+    },
+    "workflow": {
+      "review": "frontend",
+      "readiness": {
+        "status": "blocked",
+        "can_approve": false,
+        "reasons": [
+          "FIELD_REVIEW_REQUIRED",
+          "DESCRIPTION_REVIEW_RECOMMENDED"
+        ],
+        "financial": {
+          "status": "blocked",
+          "financially_ready": false,
+          "issues": [
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "vendor_name",
+              "message": "A mandatory invoice field requires human review.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "invoice_number",
+              "message": "A mandatory invoice field requires human review.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "invoice_date",
+              "message": "A mandatory invoice field requires human review.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "currency",
+              "message": "A mandatory invoice field requires human review.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "warning",
+              "field_path": "due_date",
+              "message": "Due date has not been reviewed.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "DESCRIPTION_REVIEW_RECOMMENDED",
+              "severity": "warning",
+              "field_path": "line_items.items[0].description",
+              "message": "Line-item description is missing or unreviewed.",
+              "line_item_id": "3c5d280b-74e3-4da6-ba7b-981c506b2b5d",
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[0].quantity",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[0].unit_price",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[0].amount",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "DESCRIPTION_REVIEW_RECOMMENDED",
+              "severity": "warning",
+              "field_path": "line_items.items[1].description",
+              "message": "Line-item description is missing or unreviewed.",
+              "line_item_id": "f61317ae-6c11-4f72-934c-3014a80cb066",
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[1].quantity",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[1].unit_price",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[1].amount",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "DESCRIPTION_REVIEW_RECOMMENDED",
+              "severity": "warning",
+              "field_path": "line_items.items[2].description",
+              "message": "Line-item description is missing or unreviewed.",
+              "line_item_id": "a7a0d6ce-3bb3-45a2-9ef4-bec88a02251f",
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[2].quantity",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[2].unit_price",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[2].amount",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "subtotal",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "tax_amount",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "discount_amount",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "additional_charges",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "total_amount",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            }
+          ]
+        },
+        "duplicates": {
+          "status": "no_matches",
+          "duplicate_checks_passed": true,
+          "checks": {
+            "exact_file": {
+              "state": "completed",
+              "reason": null
+            },
+            "invoice_identity": {
+              "state": "completed",
+              "reason": null
+            },
+            "possible_duplicate": {
+              "state": "completed",
+              "reason": null
+            }
+          },
+          "findings": []
+        },
+        "unresolved_findings": [],
+        "findings": []
+      }
+    }
+  },
+  {
+    "fixture": "SYN-008",
+    "format": ".pdf",
+    "upload_http_status": 503,
+    "sha256": "b32db1717b468f04f20369af536ea9025fa1f5522fdba663bdff809c818e72e3",
+    "provider": {
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "http_statuses": [
+        503
+      ],
+      "duration_seconds": 2.953,
+      "outcome": "failed",
+      "error_category": "provider_unavailable",
+      "provider_error_categories": [
+        "provider_unavailable"
+      ]
+    },
+    "comparison": {
+      "status": "no_normalized_extraction"
+    },
+    "workflow": {
+      "review": "unavailable"
+    }
+  },
+  {
+    "fixture": "SYN-009",
+    "format": ".pdf",
+    "upload_http_status": 201,
+    "sha256": "47df2398a07b971c551add1e1697b480bf3ec382b2d60daf4108c6ddc4ea665b",
+    "provider": {
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "http_statuses": [
+        200
+      ],
+      "duration_seconds": 9.297,
+      "outcome": "successful",
+      "error_category": null,
+      "provider_error_categories": []
+    },
+    "comparison": {
+      "fields": {
+        "vendor_name": {
+          "expected": "Cedar Civic Materials",
+          "actual": "Cedar Civic Materials",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_number": {
+          "expected": "LAY-009",
+          "actual": "LAY-009",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_date": {
+          "expected": "2026-12-01",
+          "actual": "2026-12-01",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "due_date": {
+          "expected": "2026-12-31",
+          "actual": "2026-12-31",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "currency": {
+          "expected": "GBP",
+          "actual": "GBP",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "subtotal": {
+          "expected": "84",
+          "actual": "84",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "tax_amount": {
+          "expected": "16.80",
+          "actual": "16.80",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "discount_amount": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "additional_charges": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "total_amount": {
+          "expected": "100.80",
+          "actual": "100.80",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].description": {
+          "expected": "Binder",
+          "actual": "Binder",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].quantity": {
+          "expected": "2",
+          "actual": "2",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].unit_price": {
+          "expected": "10",
+          "actual": "10",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].amount": {
+          "expected": "20",
+          "actual": "20",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[1].description": {
+          "expected": "Divider",
+          "actual": "Divider",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[1].quantity": {
+          "expected": "3",
+          "actual": "3",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[1].unit_price": {
+          "expected": "4",
+          "actual": "4",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[1].amount": {
+          "expected": "12",
+          "actual": "12",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[2].description": {
+          "expected": "Tray",
+          "actual": "Tray",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[2].quantity": {
+          "expected": "1",
+          "actual": "1",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[2].unit_price": {
+          "expected": "18",
+          "actual": "18",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[2].amount": {
+          "expected": "18",
+          "actual": "18",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[3].description": {
+          "expected": "Folder",
+          "actual": "Folder",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[3].quantity": {
+          "expected": "4",
+          "actual": "4",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[3].unit_price": {
+          "expected": "3",
+          "actual": "3",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[3].amount": {
+          "expected": "12",
+          "actual": "12",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[4].description": {
+          "expected": "Label pack",
+          "actual": "Label pack",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[4].quantity": {
+          "expected": "2",
+          "actual": "2",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[4].unit_price": {
+          "expected": "5",
+          "actual": "5",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[4].amount": {
+          "expected": "10",
+          "actual": "10",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[5].description": {
+          "expected": "Clip box",
+          "actual": "Clip box",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[5].quantity": {
+          "expected": "2",
+          "actual": "2",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[5].unit_price": {
+          "expected": "6",
+          "actual": "6",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[5].amount": {
+          "expected": "12",
+          "actual": "12",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        }
+      },
+      "mismatches": [],
+      "source_evidence": {
+        "vendor_name": {
+          "text": "Cedar Civic Materials",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "invoice_number": {
+          "text": "Invoice: LAY-009",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "invoice_date": {
+          "text": "Date: 2026-12-01",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "due_date": {
+          "text": "Due: 2026-12-31",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "currency": {
+          "text": "GBP",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "subtotal": {
+          "text": "Net amount GBP 84",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "tax_amount": {
+          "text": "VAT GBP 16.80",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "discount_amount": {
+          "text": "Discount GBP 0",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "additional_charges": {
+          "text": "Additional charges GBP 0",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "total_amount": {
+          "text": "Total GBP 100.80",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].description": {
+          "text": "Binder",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].quantity": {
+          "text": "2",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].unit_price": {
+          "text": "10",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].amount": {
+          "text": "20",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[1].description": {
+          "text": "Divider",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[1].quantity": {
+          "text": "3",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[1].unit_price": {
+          "text": "4",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[1].amount": {
+          "text": "12",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[2].description": {
+          "text": "Tray",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[2].quantity": {
+          "text": "1",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[2].unit_price": {
+          "text": "18",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[2].amount": {
+          "text": "18",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[3].description": {
+          "text": "Folder",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[3].quantity": {
+          "text": "4",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[3].unit_price": {
+          "text": "3",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[3].amount": {
+          "text": "12",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[4].description": {
+          "text": "Label pack",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[4].quantity": {
+          "text": "2",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[4].unit_price": {
+          "text": "5",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[4].amount": {
+          "text": "10",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[5].description": {
+          "text": "Clip box",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[5].quantity": {
+          "text": "2",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[5].unit_price": {
+          "text": "6",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[5].amount": {
+          "text": "12",
+          "page": 2,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        }
+      },
+      "line_items_expected": 6,
+      "line_items_actual": 6,
+      "extra_line_items": 0
+    },
+    "workflow": {
+      "review": "matching_fields_confirmed",
+      "validation_http_status": 200,
+      "readiness": {
+        "status": "ready",
+        "can_approve": true,
+        "reasons": [],
+        "financial": {
+          "status": "ready_for_approval",
+          "financially_ready": true,
+          "issues": []
+        },
+        "duplicates": {
+          "status": "no_matches",
+          "duplicate_checks_passed": true,
+          "checks": {
+            "exact_file": {
+              "state": "completed",
+              "reason": null
+            },
+            "invoice_identity": {
+              "state": "completed",
+              "reason": null
+            },
+            "possible_duplicate": {
+              "state": "completed",
+              "reason": null
+            }
+          },
+          "findings": []
+        },
+        "unresolved_findings": [],
+        "findings": []
+      }
+    }
+  },
+  {
+    "fixture": "SYN-010",
+    "format": ".pdf",
+    "upload_http_status": 201,
+    "sha256": "84025eebccd2f14dd783b41ab63890ce557f530f29a018324596129af511686b",
+    "provider": {
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "http_statuses": [
+        200
+      ],
+      "duration_seconds": 7.265,
+      "outcome": "successful",
+      "error_category": null,
+      "provider_error_categories": []
+    },
+    "comparison": {
+      "fields": {
+        "vendor_name": {
+          "expected": "North Quay Paper",
+          "actual": "North Quay Paper",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_number": {
+          "expected": null,
+          "actual": null,
+          "expected_status": "not_present",
+          "actual_status": "not_present",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_date": {
+          "expected": "2026-12-01",
+          "actual": "2026-12-01",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "due_date": {
+          "expected": "2026-12-31",
+          "actual": "2026-12-31",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "currency": {
+          "expected": "GBP",
+          "actual": "GBP",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "subtotal": {
+          "expected": "100",
+          "actual": "100",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "tax_amount": {
+          "expected": "20",
+          "actual": "20",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "discount_amount": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "additional_charges": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "total_amount": {
+          "expected": "120",
+          "actual": "120",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].description": {
+          "expected": "Archive tray",
+          "actual": "Archive tray",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].quantity": {
+          "expected": "2",
+          "actual": "2",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].unit_price": {
+          "expected": "50",
+          "actual": "50",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].amount": {
+          "expected": "100",
+          "actual": "100",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        }
+      },
+      "mismatches": [],
+      "source_evidence": {
+        "vendor_name": {
+          "text": "North Quay Paper",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "invoice_date": {
+          "text": "2026-12-01",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "due_date": {
+          "text": "2026-12-31",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "currency": {
+          "text": "GBP",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "subtotal": {
+          "text": "100",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "tax_amount": {
+          "text": "20",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "discount_amount": {
+          "text": "0",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "additional_charges": {
+          "text": "0",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "total_amount": {
+          "text": "120",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].description": {
+          "text": "Archive tray",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].quantity": {
+          "text": "2",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].unit_price": {
+          "text": "50",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].amount": {
+          "text": "100",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        }
+      },
+      "line_items_expected": 1,
+      "line_items_actual": 1,
+      "extra_line_items": 0
+    },
+    "workflow": {
+      "review": "matching_fields_confirmed",
+      "validation_http_status": 200,
+      "readiness": {
+        "status": "blocked",
+        "can_approve": false,
+        "reasons": [
+          "REQUIRED_FIELD_MISSING",
+          "DUPLICATE_CHECKS_INCOMPLETE"
+        ],
+        "financial": {
+          "status": "blocked",
+          "financially_ready": false,
+          "issues": [
+            {
+              "code": "REQUIRED_FIELD_MISSING",
+              "severity": "error",
+              "field_path": "invoice_number",
+              "message": "A mandatory invoice field is required.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            }
+          ]
+        },
+        "duplicates": {
+          "status": "incomplete",
+          "duplicate_checks_passed": false,
+          "checks": {
+            "exact_file": {
+              "state": "completed",
+              "reason": null
+            },
+            "invoice_identity": {
+              "state": "unavailable",
+              "reason": "A usable supplier and invoice number are required."
+            },
+            "possible_duplicate": {
+              "state": "completed",
+              "reason": null
+            }
+          },
+          "findings": []
+        },
+        "unresolved_findings": [],
+        "findings": []
+      }
+    }
+  },
+  {
+    "fixture": "SYN-011",
+    "format": ".pdf",
+    "upload_http_status": 201,
+    "sha256": "3fcc713364fbd6a289e685e4e7ae6cc1067c4ef541155eca15c0abb9dc58d4c3",
+    "provider": {
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "http_statuses": [
+        200
+      ],
+      "duration_seconds": 5.234,
+      "outcome": "successful",
+      "error_category": null,
+      "provider_error_categories": []
+    },
+    "comparison": {
+      "fields": {
+        "vendor_name": {
+          "expected": "Orchard Fixture Works",
+          "actual": "Orchard Fixture Works",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_number": {
+          "expected": "EXT-011",
+          "actual": "EXT-011",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_date": {
+          "expected": "2026-12-01",
+          "actual": "2026-12-01",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "due_date": {
+          "expected": "2026-12-31",
+          "actual": "2026-12-31",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "currency": {
+          "expected": "GBP",
+          "actual": "GBP",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "subtotal": {
+          "expected": "100",
+          "actual": "100",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "tax_amount": {
+          "expected": "20",
+          "actual": "20",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "discount_amount": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "additional_charges": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "total_amount": {
+          "expected": "125",
+          "actual": "125",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].description": {
+          "expected": "Archive tray",
+          "actual": "Archive tray",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].quantity": {
+          "expected": "2",
+          "actual": "2",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].unit_price": {
+          "expected": "50",
+          "actual": "50",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].amount": {
+          "expected": "100",
+          "actual": "100",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        }
+      },
+      "mismatches": [],
+      "source_evidence": {
+        "vendor_name": {
+          "text": "Orchard Fixture Works",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "invoice_number": {
+          "text": "EXT-011",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "invoice_date": {
+          "text": "2026-12-01",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "due_date": {
+          "text": "2026-12-31",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "currency": {
+          "text": "GBP",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "subtotal": {
+          "text": "100",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "tax_amount": {
+          "text": "20",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "discount_amount": {
+          "text": "0",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "additional_charges": {
+          "text": "0",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "total_amount": {
+          "text": "125",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].description": {
+          "text": "Archive tray",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].quantity": {
+          "text": "2",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].unit_price": {
+          "text": "50",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "line_items[0].amount": {
+          "text": "100",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        }
+      },
+      "line_items_expected": 1,
+      "line_items_actual": 1,
+      "extra_line_items": 0
+    },
+    "workflow": {
+      "review": "matching_fields_confirmed",
+      "validation_http_status": 200,
+      "readiness": {
+        "status": "blocked",
+        "can_approve": false,
+        "reasons": [
+          "TOTAL_MISMATCH"
+        ],
+        "financial": {
+          "status": "blocked",
+          "financially_ready": false,
+          "issues": [
+            {
+              "code": "TOTAL_MISMATCH",
+              "severity": "error",
+              "field_path": "total_amount",
+              "message": "Printed invoice total does not match subtotal plus tax minus discount plus charges.",
+              "line_item_id": null,
+              "expected": "120",
+              "actual": "125",
+              "difference": "5"
+            }
+          ]
+        },
+        "duplicates": {
+          "status": "no_matches",
+          "duplicate_checks_passed": true,
+          "checks": {
+            "exact_file": {
+              "state": "completed",
+              "reason": null
+            },
+            "invoice_identity": {
+              "state": "completed",
+              "reason": null
+            },
+            "possible_duplicate": {
+              "state": "completed",
+              "reason": null
+            }
+          },
+          "findings": []
+        },
+        "unresolved_findings": [],
+        "findings": []
+      }
+    }
+  },
+  {
+    "fixture": "SYN-013",
+    "format": ".pdf",
+    "upload_http_status": 503,
+    "sha256": "793221913f1eea8ba19a2f702768f27227f62c82c0c9c3f689b88bb13b01056b",
+    "provider": {
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "http_statuses": [
+        503
+      ],
+      "duration_seconds": 4.703,
+      "outcome": "failed",
+      "error_category": "provider_unavailable",
+      "provider_error_categories": [
+        "provider_unavailable"
+      ]
+    },
+    "comparison": {
+      "status": "no_normalized_extraction"
+    },
+    "workflow": {
+      "review": "unavailable"
+    }
+  },
+  {
+    "fixture": "SYN-018",
+    "format": ".pdf",
+    "upload_http_status": 201,
+    "sha256": "90b4f2c8cc1a5dca2a03711f4d1f3717bdcd302d4cb0e8804747f1ea52e25f4d",
+    "provider": {
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "http_statuses": [
+        200
+      ],
+      "duration_seconds": 7.047,
+      "outcome": "partial",
+      "error_category": null,
+      "provider_error_categories": []
+    },
+    "comparison": {
+      "fields": {
+        "vendor_name": {
+          "expected": null,
+          "actual": "Birch Quotation Studio",
+          "expected_status": "not_present",
+          "actual_status": "extracted",
+          "value_matches": false,
+          "status_matches": false
+        },
+        "invoice_number": {
+          "expected": null,
+          "actual": null,
+          "expected_status": "not_present",
+          "actual_status": "not_present",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_date": {
+          "expected": null,
+          "actual": null,
+          "expected_status": "not_present",
+          "actual_status": "not_present",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "due_date": {
+          "expected": null,
+          "actual": null,
+          "expected_status": "not_present",
+          "actual_status": "not_present",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "currency": {
+          "expected": null,
+          "actual": "GBP",
+          "expected_status": "not_present",
+          "actual_status": "extracted",
+          "value_matches": false,
+          "status_matches": false
+        },
+        "subtotal": {
+          "expected": null,
+          "actual": null,
+          "expected_status": "not_present",
+          "actual_status": "not_present",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "tax_amount": {
+          "expected": null,
+          "actual": null,
+          "expected_status": "not_present",
+          "actual_status": "not_present",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "discount_amount": {
+          "expected": null,
+          "actual": null,
+          "expected_status": "not_present",
+          "actual_status": "not_present",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "additional_charges": {
+          "expected": null,
+          "actual": null,
+          "expected_status": "not_present",
+          "actual_status": "not_present",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "total_amount": {
+          "expected": null,
+          "actual": "72",
+          "expected_status": "not_present",
+          "actual_status": "extracted",
+          "value_matches": false,
+          "status_matches": false
+        }
+      },
+      "mismatches": [
+        "vendor_name",
+        "currency",
+        "total_amount"
+      ],
+      "source_evidence": {
+        "vendor_name": {
+          "text": "Birch Quotation Studio",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "currency": {
+          "text": "GBP",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        },
+        "total_amount": {
+          "text": "GBP 72",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": null
+        }
+      },
+      "line_items_expected": 0,
+      "line_items_actual": 1,
+      "extra_line_items": 1
+    },
+    "workflow": {
+      "review": "withheld_document_is_quotation",
+      "readiness": {
+        "status": "blocked",
+        "can_approve": false,
+        "reasons": [
+          "FIELD_REVIEW_REQUIRED",
+          "REQUIRED_FIELD_MISSING",
+          "DUE_DATE_UNRESOLVED",
+          "LINE_ITEM_COLLECTION_INCOMPLETE",
+          "DESCRIPTION_REVIEW_RECOMMENDED",
+          "SUBTOTAL_RECONCILIATION_UNAVAILABLE",
+          "TOTAL_RECONCILIATION_UNAVAILABLE",
+          "DUPLICATE_CHECKS_INCOMPLETE"
+        ],
+        "financial": {
+          "status": "blocked",
+          "financially_ready": false,
+          "issues": [
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "vendor_name",
+              "message": "A mandatory invoice field requires human review.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "REQUIRED_FIELD_MISSING",
+              "severity": "error",
+              "field_path": "invoice_number",
+              "message": "A mandatory invoice field is required.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "REQUIRED_FIELD_MISSING",
+              "severity": "error",
+              "field_path": "invoice_date",
+              "message": "A mandatory invoice field is required.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "currency",
+              "message": "A mandatory invoice field requires human review.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "DUE_DATE_UNRESOLVED",
+              "severity": "warning",
+              "field_path": "due_date",
+              "message": "The invoice does not contain a resolved due date.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "LINE_ITEM_COLLECTION_INCOMPLETE",
+              "severity": "error",
+              "field_path": "line_items",
+              "message": "A complete line-item collection is required for reconciliation.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "DESCRIPTION_REVIEW_RECOMMENDED",
+              "severity": "warning",
+              "field_path": "line_items.items[0].description",
+              "message": "Line-item description is missing or unreviewed.",
+              "line_item_id": "096fcb9c-715c-4641-8f55-78dc5c1c56d7",
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[0].quantity",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "line_items.items[0].unit_price",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "REQUIRED_FIELD_MISSING",
+              "severity": "error",
+              "field_path": "line_items.items[0].amount",
+              "message": "A resolved numeric value is required.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "REQUIRED_FIELD_MISSING",
+              "severity": "error",
+              "field_path": "subtotal",
+              "message": "A resolved numeric value is required.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "SUBTOTAL_RECONCILIATION_UNAVAILABLE",
+              "severity": "error",
+              "field_path": "subtotal",
+              "message": "Subtotal cannot be reconciled without a complete collection and all printed line amounts.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "REQUIRED_FIELD_MISSING",
+              "severity": "error",
+              "field_path": "tax_amount",
+              "message": "A resolved numeric value is required.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "REQUIRED_FIELD_MISSING",
+              "severity": "error",
+              "field_path": "discount_amount",
+              "message": "A resolved numeric value is required.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "REQUIRED_FIELD_MISSING",
+              "severity": "error",
+              "field_path": "additional_charges",
+              "message": "A resolved numeric value is required.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "total_amount",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "TOTAL_RECONCILIATION_UNAVAILABLE",
+              "severity": "error",
+              "field_path": "total_amount",
+              "message": "Total cannot be reconciled because one or more financial components are unresolved.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            }
+          ]
+        },
+        "duplicates": {
+          "status": "incomplete",
+          "duplicate_checks_passed": false,
+          "checks": {
+            "exact_file": {
+              "state": "completed",
+              "reason": null
+            },
+            "invoice_identity": {
+              "state": "unavailable",
+              "reason": "A usable supplier and invoice number are required."
+            },
+            "possible_duplicate": {
+              "state": "unavailable",
+              "reason": "Supplier, date, supported currency and bounded total are required."
+            }
+          },
+          "findings": []
+        },
+        "unresolved_findings": [],
+        "findings": []
+      }
+    }
+  },
+  {
+    "fixture": "SYN-020",
+    "format": ".png",
+    "upload_http_status": 201,
+    "sha256": "2a433ec2d748cadfa9aa1b0adf4443856732b68626cfd9dd948cee4d0c4ce618",
+    "provider": {
+      "model": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "http_statuses": [
+        200
+      ],
+      "duration_seconds": 5.063,
+      "outcome": "successful",
+      "error_category": null,
+      "provider_error_categories": []
+    },
+    "comparison": {
+      "fields": {
+        "vendor_name": {
+          "expected": "Elm Blur Supply",
+          "actual": "Elm Blur Supply",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "invoice_number": {
+          "expected": null,
+          "actual": "BLUR-020",
+          "expected_status": "unreadable",
+          "actual_status": "extracted",
+          "value_matches": false,
+          "status_matches": false
+        },
+        "invoice_date": {
+          "expected": "2026-12-01",
+          "actual": "2026-12-01",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "due_date": {
+          "expected": "2026-12-31",
+          "actual": "2026-12-31",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "currency": {
+          "expected": "GBP",
+          "actual": "GBP",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "subtotal": {
+          "expected": "100",
+          "actual": "100",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "tax_amount": {
+          "expected": "20",
+          "actual": "20",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "discount_amount": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "additional_charges": {
+          "expected": "0",
+          "actual": "0",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "total_amount": {
+          "expected": null,
+          "actual": "120",
+          "expected_status": "unreadable",
+          "actual_status": "extracted",
+          "value_matches": false,
+          "status_matches": false
+        },
+        "line_items[0].description": {
+          "expected": "Archive tray",
+          "actual": "Archive tray",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].quantity": {
+          "expected": "2",
+          "actual": "2",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].unit_price": {
+          "expected": "50",
+          "actual": "50",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        },
+        "line_items[0].amount": {
+          "expected": "100",
+          "actual": "100",
+          "expected_status": "extracted",
+          "actual_status": "extracted",
+          "value_matches": true,
+          "status_matches": true
+        }
+      },
+      "mismatches": [
+        "invoice_number",
+        "total_amount"
+      ],
+      "source_evidence": {
+        "vendor_name": {
+          "text": "Elm Blur Supply",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "invoice_number": {
+          "text": "Reference: BLUR-020",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "invoice_date": {
+          "text": "Date: 2026-12-01",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "due_date": {
+          "text": "Due: 2026-12-31",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "currency": {
+          "text": "Currency: GBP",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "subtotal": {
+          "text": "Subtotal: 100",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "tax_amount": {
+          "text": "Tax: 20",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "discount_amount": {
+          "text": "Discount: 0",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "additional_charges": {
+          "text": "Charges: 0",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "total_amount": {
+          "text": "Total: 120",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "line_items[0].description": {
+          "text": "Archive tray",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "line_items[0].quantity": {
+          "text": "2",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "line_items[0].unit_price": {
+          "text": "50",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        },
+        "line_items[0].amount": {
+          "text": "100",
+          "page": 1,
+          "text_match": true,
+          "page_match": true,
+          "image_check": "underlying print only; visual readability not established"
+        }
+      },
+      "line_items_expected": 1,
+      "line_items_actual": 1,
+      "extra_line_items": 0
+    },
+    "workflow": {
+      "review": "matching_fields_confirmed",
+      "validation_http_status": 200,
+      "readiness": {
+        "status": "blocked",
+        "can_approve": false,
+        "reasons": [
+          "FIELD_REVIEW_REQUIRED"
+        ],
+        "financial": {
+          "status": "blocked",
+          "financially_ready": false,
+          "issues": [
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "invoice_number",
+              "message": "A mandatory invoice field requires human review.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            },
+            {
+              "code": "FIELD_REVIEW_REQUIRED",
+              "severity": "error",
+              "field_path": "total_amount",
+              "message": "A human must confirm or correct this financial value.",
+              "line_item_id": null,
+              "expected": null,
+              "actual": null,
+              "difference": null
+            }
+          ]
+        },
+        "duplicates": {
+          "status": "no_matches",
+          "duplicate_checks_passed": true,
+          "checks": {
+            "exact_file": {
+              "state": "completed",
+              "reason": null
+            },
+            "invoice_identity": {
+              "state": "completed",
+              "reason": null
+            },
+            "possible_duplicate": {
+              "state": "completed",
+              "reason": null
+            }
+          },
+          "findings": []
+        },
+        "unresolved_findings": [],
+        "findings": []
+      }
+    }
+  }
+]

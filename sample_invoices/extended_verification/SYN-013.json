@@ -1,0 +1,54 @@
+{
+  "id": "SYN-013",
+  "title": "Reformatted duplicate",
+  "filename": "SYN-013.pdf",
+  "format": "PDF",
+  "mode": "pdf",
+  "expected": {
+    "vendor_name": "Example Lantern Supplies",
+    "invoice_number": "SIM-001",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "line_items": [
+      {
+        "description": "Lantern",
+        "quantity": "2",
+        "unit_price": "100",
+        "amount": "200"
+      },
+      {
+        "description": "Bracket",
+        "quantity": "1",
+        "unit_price": "300",
+        "amount": "300"
+      }
+    ],
+    "subtotal": "500",
+    "tax_amount": "100",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "600"
+  },
+  "printed": {},
+  "field_statuses": {},
+  "expected_outcome": "Different bytes, same supplier and invoice number; approval blocked.",
+  "historical_record": "Approve SYN-001 first.",
+  "human_action": "Review all fields",
+  "printed_lines": [
+    "INVOICE",
+    "Example Lantern Supplies",
+    "Reference: SIM-001",
+    "Date: 2026-12-01",
+    "Due: 2026-12-31",
+    "Currency: GBP",
+    "Description / Qty / Rate / Amount",
+    "Lantern / 2 / 100 / 200",
+    "Bracket / 1 / 300 / 300",
+    "Subtotal: 500",
+    "Tax: 100",
+    "Discount: 0",
+    "Charges: 0",
+    "Total: 600"
+  ]
+}

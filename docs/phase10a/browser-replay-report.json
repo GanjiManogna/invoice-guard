@@ -1,0 +1,10 @@
+{
+  "fixture": "SYN-007",
+  "invoice_id": "c2300233-b27b-4b17-83bf-1447ea997d82",
+  "recovery": "captured_normalized_response_replay",
+  "review_saved": true,
+  "approved": false,
+  "fields_confirmed_against_ground_truth": 22,
+  "readiness": "ready",
+  "can_approve": true
+}

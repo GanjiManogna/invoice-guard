@@ -1,0 +1,47 @@
+{
+  "id": "SYN-012",
+  "title": "Same number, different supplier",
+  "filename": "SYN-012.pdf",
+  "format": "PDF",
+  "mode": "pdf",
+  "expected": {
+    "vendor_name": "Willow Office Cooperative",
+    "invoice_number": "SIM-001",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "120",
+    "tax_amount": "24",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "144",
+    "line_items": [
+      {
+        "description": "Desk mat",
+        "quantity": "3",
+        "unit_price": "40",
+        "amount": "120"
+      }
+    ]
+  },
+  "printed": {},
+  "field_statuses": {},
+  "expected_outcome": "No exact identity match with approved SYN-001.",
+  "historical_record": "Approve SYN-001 first.",
+  "human_action": "Review all fields",
+  "printed_lines": [
+    "INVOICE",
+    "Willow Office Cooperative",
+    "Reference: SIM-001",
+    "Date: 2026-12-01",
+    "Due: 2026-12-31",
+    "Currency: GBP",
+    "Description / Qty / Rate / Amount",
+    "Desk mat / 3 / 40 / 120",
+    "Subtotal: 120",
+    "Tax: 24",
+    "Discount: 0",
+    "Charges: 0",
+    "Total: 144"
+  ]
+}

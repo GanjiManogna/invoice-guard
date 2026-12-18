@@ -1,0 +1,49 @@
+{
+  "id": "SYN-019",
+  "title": "Credit note",
+  "filename": "SYN-019.pdf",
+  "format": "PDF",
+  "mode": "pdf",
+  "expected": {
+    "vendor_name": "Ash Returns Studio",
+    "invoice_number": "CR-019",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "-100",
+    "tax_amount": "-20",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "-120",
+    "line_items": [
+      {
+        "description": "Returned tray",
+        "quantity": "-1",
+        "unit_price": "100",
+        "amount": "-100"
+      }
+    ]
+  },
+  "printed": {
+    "document_type": "Credit note"
+  },
+  "field_statuses": {},
+  "expected_outcome": "Negative amounts are unsupported; approval blocked.",
+  "historical_record": "None",
+  "human_action": "Review all fields",
+  "printed_lines": [
+    "CREDIT NOTE",
+    "Ash Returns Studio",
+    "Reference: CR-019",
+    "Date: 2026-12-01",
+    "Due: 2026-12-31",
+    "Currency: GBP",
+    "Description / Qty / Rate / Amount",
+    "Returned tray / -1 / 100 / -100",
+    "Subtotal: -100",
+    "Tax: -20",
+    "Discount: 0",
+    "Charges: 0",
+    "Total: -120"
+  ]
+}

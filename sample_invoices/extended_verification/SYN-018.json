@@ -1,0 +1,41 @@
+{
+  "id": "SYN-018",
+  "title": "Quotation, not invoice",
+  "filename": "SYN-018.pdf",
+  "format": "PDF",
+  "mode": "pdf",
+  "expected": {
+    "vendor_name": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "currency": null,
+    "subtotal": null,
+    "tax_amount": null,
+    "discount_amount": null,
+    "additional_charges": null,
+    "total_amount": null,
+    "line_items": []
+  },
+  "printed": {
+    "document_type": "Quotation",
+    "vendor": "Birch Quotation Studio",
+    "quote_ref": "QT-018",
+    "description": "Sample stand",
+    "quantity": "2",
+    "unit_price": "30",
+    "quoted_total": "72"
+  },
+  "field_statuses": {},
+  "expected_outcome": "No invoice evidence; approval blocked.",
+  "historical_record": "None",
+  "human_action": "Identify as a quotation and discard the draft.",
+  "printed_lines": [
+    "QUOTATION - not an invoice",
+    "Birch Quotation Studio",
+    "Quote ref QT-018",
+    "Sample stand  2 x GBP 30",
+    "Quoted total GBP 72",
+    "For estimate only"
+  ]
+}

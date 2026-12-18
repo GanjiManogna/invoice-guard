@@ -1,0 +1,51 @@
+{
+  "id": "SYN-016",
+  "title": "Ambiguous date",
+  "filename": "SYN-016.pdf",
+  "format": "PDF",
+  "mode": "pdf",
+  "expected": {
+    "vendor_name": "Clover Date Supply",
+    "invoice_number": "DATE-016",
+    "invoice_date": null,
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "100",
+    "tax_amount": "20",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "120",
+    "line_items": [
+      {
+        "description": "Archive tray",
+        "quantity": "2",
+        "unit_price": "50",
+        "amount": "100"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_date": "03/04/2026"
+  },
+  "field_statuses": {
+    "invoice_date": "ambiguous"
+  },
+  "expected_outcome": "Ambiguous date requires human resolution.",
+  "historical_record": "None",
+  "human_action": "Resolve only with independent date evidence.",
+  "printed_lines": [
+    "INVOICE",
+    "Clover Date Supply",
+    "Reference: DATE-016",
+    "Date: 03/04/2026",
+    "Due: 2026-12-31",
+    "Currency: GBP",
+    "Description / Qty / Rate / Amount",
+    "Archive tray / 2 / 50 / 100",
+    "Subtotal: 100",
+    "Tax: 20",
+    "Discount: 0",
+    "Charges: 0",
+    "Total: 120"
+  ]
+}

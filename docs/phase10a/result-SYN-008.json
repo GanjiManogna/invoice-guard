@@ -1,0 +1,19 @@
+{
+  "fixture": "SYN-008",
+  "model": "gemini-3.5-flash-lite",
+  "attempts": 1,
+  "http_statuses": [
+    503
+  ],
+  "duration_seconds": 2.953,
+  "outcome": "failed",
+  "error_category": "provider_unavailable",
+  "provider_error_categories": [
+    "provider_unavailable"
+  ],
+  "extracted": null,
+  "structured_failure": null,
+  "normalization_issue_codes": [
+    "provider_unavailable"
+  ]
+}

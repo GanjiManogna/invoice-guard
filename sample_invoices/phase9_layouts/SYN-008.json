@@ -1,0 +1,30 @@
+{
+  "id": "SYN-008",
+  "filename": "SYN-008.pdf",
+  "expected": {
+    "vendor_name": "Meadow Office Studio",
+    "invoice_number": "LAY-008",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "70",
+    "tax_amount": "14.00",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "84.00",
+    "line_items": [
+      {
+        "description": "Desk tray",
+        "quantity": "2",
+        "unit_price": "25",
+        "amount": "50"
+      },
+      {
+        "description": "Pen set",
+        "quantity": "2",
+        "unit_price": "10",
+        "amount": "20"
+      }
+    ]
+  }
+}

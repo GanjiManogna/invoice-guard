@@ -1,0 +1,54 @@
+{
+  "id": "SYN-015",
+  "title": "Fractional quantities",
+  "filename": "SYN-015.pdf",
+  "format": "PDF",
+  "mode": "pdf",
+  "expected": {
+    "vendor_name": "Fable Metric Works",
+    "invoice_number": "DEC-015",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "32.95",
+    "tax_amount": "6.59",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "39.54",
+    "line_items": [
+      {
+        "description": "Ribbon spool",
+        "quantity": "1.5",
+        "unit_price": "19.90",
+        "amount": "29.85"
+      },
+      {
+        "description": "Tape roll",
+        "quantity": "0.25",
+        "unit_price": "12.40",
+        "amount": "3.10"
+      }
+    ]
+  },
+  "printed": {},
+  "field_statuses": {},
+  "expected_outcome": "Decimal arithmetic reconciles within existing tolerance.",
+  "historical_record": "None",
+  "human_action": "Review all fields",
+  "printed_lines": [
+    "INVOICE",
+    "Fable Metric Works",
+    "Reference: DEC-015",
+    "Date: 2026-12-01",
+    "Due: 2026-12-31",
+    "Currency: GBP",
+    "Description / Qty / Rate / Amount",
+    "Ribbon spool / 1.5 / 19.90 / 29.85",
+    "Tape roll / 0.25 / 12.40 / 3.10",
+    "Subtotal: 32.95",
+    "Tax: 6.59",
+    "Discount: 0",
+    "Charges: 0",
+    "Total: 39.54"
+  ]
+}

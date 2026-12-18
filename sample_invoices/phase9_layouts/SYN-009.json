@@ -1,0 +1,54 @@
+{
+  "id": "SYN-009",
+  "filename": "SYN-009.pdf",
+  "expected": {
+    "vendor_name": "Cedar Civic Materials",
+    "invoice_number": "LAY-009",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "currency": "GBP",
+    "subtotal": "84",
+    "tax_amount": "16.80",
+    "discount_amount": "0",
+    "additional_charges": "0",
+    "total_amount": "100.80",
+    "line_items": [
+      {
+        "description": "Binder",
+        "quantity": "2",
+        "unit_price": "10",
+        "amount": "20"
+      },
+      {
+        "description": "Divider",
+        "quantity": "3",
+        "unit_price": "4",
+        "amount": "12"
+      },
+      {
+        "description": "Tray",
+        "quantity": "1",
+        "unit_price": "18",
+        "amount": "18"
+      },
+      {
+        "description": "Folder",
+        "quantity": "4",
+        "unit_price": "3",
+        "amount": "12"
+      },
+      {
+        "description": "Label pack",
+        "quantity": "2",
+        "unit_price": "5",
+        "amount": "10"
+      },
+      {
+        "description": "Clip box",
+        "quantity": "2",
+        "unit_price": "6",
+        "amount": "12"
+      }
+    ]
+  }
+}

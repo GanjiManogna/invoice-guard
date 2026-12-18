@@ -1,0 +1,30 @@
+# Preparation only. Do not create this service until server-side access controls are verified.
+services:
+  - type: web
+    name: invoiceguard-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    autoDeployTrigger: 'off'
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: INVOICEGUARD_MODE
+        value: production
+      - key: DEMO_ACCESS_CODE
+        sync: false
+      - key: EXTRACTION_BUDGET
+        value: '0'
+      - key: SESSION_EXTRACTION_LIMIT
+        value: '0'
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: GEMINI_MAX_ATTEMPTS
+        value: '1'

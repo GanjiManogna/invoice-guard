@@ -1,0 +1,123 @@
+{
+  "fixture": "SYN-010",
+  "model": "gemini-3.5-flash-lite",
+  "attempts": 1,
+  "http_statuses": [
+    200
+  ],
+  "duration_seconds": 7.265,
+  "outcome": "successful",
+  "error_category": null,
+  "provider_error_categories": [],
+  "extracted": {
+    "vendor_name": {
+      "value": "North Quay Paper",
+      "status": "extracted",
+      "source_text": "North Quay Paper",
+      "page_number": 1,
+      "note": null
+    },
+    "invoice_number": {
+      "value": null,
+      "status": "not_present",
+      "source_text": null,
+      "page_number": null,
+      "note": null
+    },
+    "invoice_date": {
+      "value": "2026-12-01",
+      "status": "extracted",
+      "source_text": "2026-12-01",
+      "page_number": 1,
+      "note": null
+    },
+    "due_date": {
+      "value": "2026-12-31",
+      "status": "extracted",
+      "source_text": "2026-12-31",
+      "page_number": 1,
+      "note": null
+    },
+    "currency": {
+      "value": "GBP",
+      "status": "extracted",
+      "source_text": "GBP",
+      "page_number": 1,
+      "note": null
+    },
+    "line_items": {
+      "status": "extracted",
+      "items": [
+        {
+          "line_item_id": "201ea224-ee49-48e6-a1bd-fc92c8c50d94",
+          "original_position": 1,
+          "description": {
+            "value": "Archive tray",
+            "status": "extracted",
+            "source_text": "Archive tray",
+            "page_number": 1,
+            "note": null
+          },
+          "quantity": {
+            "value": "2",
+            "status": "extracted",
+            "source_text": "2",
+            "page_number": 1,
+            "note": null
+          },
+          "unit_price": {
+            "value": "50",
+            "status": "extracted",
+            "source_text": "50",
+            "page_number": 1,
+            "note": null
+          },
+          "amount": {
+            "value": "100",
+            "status": "extracted",
+            "source_text": "100",
+            "page_number": 1,
+            "note": null
+          }
+        }
+      ]
+    },
+    "subtotal": {
+      "value": "100",
+      "status": "extracted",
+      "source_text": "100",
+      "page_number": 1,
+      "note": null
+    },
+    "tax_amount": {
+      "value": "20",
+      "status": "extracted",
+      "source_text": "20",
+      "page_number": 1,
+      "note": null
+    },
+    "discount_amount": {
+      "value": "0",
+      "status": "extracted",
+      "source_text": "0",
+      "page_number": 1,
+      "note": null
+    },
+    "additional_charges": {
+      "value": "0",
+      "status": "extracted",
+      "source_text": "0",
+      "page_number": 1,
+      "note": null
+    },
+    "total_amount": {
+      "value": "120",
+      "status": "extracted",
+      "source_text": "120",
+      "page_number": 1,
+      "note": null
+    }
+  },
+  "structured_failure": null,
+  "normalization_issue_codes": []
+}
